@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anugrah Jaya | Solusi Sparepart & Perbaikan Mobil Premium</title>
+    <meta name="description"
+        content="Anugrah Jaya menyediakan sparepart mobil berkualitas dan jasa perbaikan profesional di Indonesia. Pesan sekarang melalui WhatsApp.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body id="home">
+    <div class="bg-blob blob-1"></div>
+    <div class="bg-blob blob-2"></div>
+
+    <header>
+        <div class="container">
+            <nav>
+                <a href="#" class="logo">ANUGRAH JAYA</a>
+                <div class="nav-links">
+                    <a href="#home">Home</a>
+                    <a href="#layanan">Layanan</a>
+                    <a href="#testimonial">Testimonial</a>
+                    <a href="#pesan">Pesan</a>
+                    <a href="#kontak">Kontak</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero container">
+            <div class="hero-content">
+                <h1>REDEFINING AUTO CARE</h1>
+                <p>Spesialis sparepart original dan perbaikan mobil dengan standar presisi tinggi. Kami membawa kualitas
+                    workshop kelas dunia ke garasi Anda.</p>
+                <div class="hero-btns">
+                    <a href="#pesan" class="btn">Pesan Sekarang</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <!-- Placeholder for 3D Car Visual - Note: Replace with actual 3D render image -->
+                <img src="https://images.unsplash.com/photo-1617469767053-d3b523a0b982?auto=format&fit=crop&q=80&w=1200"
+                    alt="Modern 3D Car Visual" class="car-3d-placeholder" id="hero-car">
+            </div>
+        </section>
+
+        <!-- Layanan Kami -->
+        <section id="layanan">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Layanan Kami</h2>
+                    <div></div>
+                </div>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <i class="fas fa-tools service-icon"></i>
+                        <h3>Perbaikan Mobil</h3>
+                        <p>Layanan mekanik profesional untuk segala jenis kerusakan mesin, elektrikal, dan kaki-kaki.
+                        </p>
+                    </div>
+                    <div class="service-card">
+                        <i class="fas fa-cogs service-icon"></i>
+                        <h3>Sparepart Original</h3>
+                        <p>Penyediaan suku cadang asli untuk berbagai brand populer di Indonesia seperti Toyota,
+                            Mitsubishi, Honda, dan lainnya.</p>
+                    </div>
+                    <div class="service-card">
+                        <i class="fas fa-shield-alt service-icon"></i>
+                        <h3>Maintenance Rutin</h3>
+                        <p>Perawatan berkala untuk memastikan performa kendaraan Anda tetap optimal di jalan raya.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonial -->
+        <section id="testimonial" class="testimonials">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Apa Kata Mereka</h2>
+                    <div></div>
+                </div>
+                <div class="testimonial-slider">
+                    <div class="testimonial-card">
+                        <p>"Pelayanan cepat dan sparepartnya benar-benar original. Mobil Pajero saya kembali prima
+                            setelah ganti shockbreaker di sini."</p>
+                        <div class="testimonial-author">Bpk. Santoso - Medan</div>
+                    </div>
+                    <div class="testimonial-card">
+                        <p>"Sangat praktis bisa pesan lewat WhatsApp. Mekaniknya datang tepat waktu dan kerjanya rapi
+                            sekali."</p>
+                        <div class="testimonial-author">Ibu Ratna - Medan</div>
+                    </div>
+                    <div class="testimonial-card">
+                        <p>"Harga kompetitif untuk kualitas sparepart yang sulit dicari di bengkel biasa. Recommended!"
+                        </p>
+                        <div class="testimonial-author">Andi - Medan</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Order Form Section -->
+        <section id="pesan" class="order-section">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Pemesanan Layanan</h2>
+                    <div></div>
+                </div>
+                <div class="order-container">
+                    <form id="orderForm">
+                        <div class="form-group">
+                            <label for="nama">Nama Lengkap</label>
+                            <input type="text" id="nama" placeholder="Masukkan nama Anda" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="tipe_mobil">Tipe Mobil (Contoh: Avanza, Xpander, Pajero)</label>
+                            <input type="text" id="tipe_mobil" placeholder="Tipe mobil Anda" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="jenis_layanan">Jenis Layanan</label>
+                            <select id="jenis_layanan" required>
+                                <option value="">Pilih Layanan</option>
+                                <option value="Beli Sparepart">Beli Sparepart</option>
+                                <option value="Jasa Perbaikan">Jasa Perbaikan</option>
+                                <option value="Konsultasi">Konsultasi Kerusakan</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="detail">Detail Pesanan / Keluhan</label>
+                            <textarea id="detail" rows="4"
+                                placeholder="Sebutkan sparepart yang dicari atau masalah mobil Anda"
+                                required></textarea>
+                        </div>
+                        <button type="submit" class="btn" style="width: 100%;">Kirim ke WhatsApp <i
+                                class="fab fa-whatsapp"></i></button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- About / Contact -->
+        <section id="kontak">
+            <div class="container footer">
+                <div class="section-title">
+                    <h2>Tentang Kami</h2>
+                    <div></div>
+                </div>
+                <div class="contact-info">
+                    <p>Anugrah Jaya adalah mitra terpercaya Anda untuk urusan otomotif di Indonesia. Kami berdedikasi
+                        memberikan solusi terbaik bagi setiap pemilik kendaraan, mulai dari ketersediaan suku cadang
+                        hingga jasa perbaikan ahli.</p>
+                    <div style="margin: 3rem 0;">
+                        <a href="https://wa.me/6281234567890" target="_blank" class="btn"
+                            style="background: #25D366; border: none;">
+                            <i class="fab fa-whatsapp"></i> Hubungi Kami di WhatsApp
+                        </a>
+                    </div>
+                    <p><i class="fas fa-map-marker-alt"></i> Workshop: Jl. Otomotif No. 123, Medan</p>
+                </div>
+                <div class="social-links">
+                    <a href="#" class="btn" style="padding: 0.5rem 1rem;"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="btn" style="padding: 0.5rem 1rem;"><i class="fab fa-facebook"></i></a>
+                    <a href="https://wa.me/6281234567890" target="_blank" class="btn" style="padding: 0.5rem 1rem;"><i
+                            class="fab fa-whatsapp"></i></a>
+                </div>
+                <p style="margin-top: 3rem; color: var(--text-dim); font-size: 0.8rem;">&copy; 2024 Anugrah Jaya. All
+                    Rights Reserved.</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
